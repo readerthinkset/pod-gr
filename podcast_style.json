@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY GREEK",
+ "language": "Greek",
+ "native_label": "GREEK",
+ "level": "A2",
+ "speaking": "milá",
+ "listening": "akoúei",
+ "host1": "NIKOS",
+ "host2": "ELENI",
+ "site": "velocitygreek.com",
+ "accent": [
+  125,
+  211,
+  252
+ ],
+ "accent2": [
+  59,
+  110,
+  230
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": "translit",
+ "script_font": "NotoSans-Bold.ttf",
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "el"
+}
